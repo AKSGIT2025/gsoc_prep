@@ -2,3 +2,5 @@ trying to unstage.
 example text1
 example text 2
 
+NEW feature
+new feature 2
